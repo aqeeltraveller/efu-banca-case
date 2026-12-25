@@ -1,5 +1,7 @@
 # EFU Banca Case (Android App)
 
+**Direct APK Download (`2.8 MB`):** [Download EFU-Banca-Case-v1.0.apk](https://github.com/aqeeltraveller/efu-banca-case/raw/main/downloads/EFU-Banca-Case-v1.0.apk)
+
 Native Android app built with **Kotlin + Jetpack Compose + CameraX + Google ML Kit** for EFU Bancassurance field agents.
 
 ## Features
